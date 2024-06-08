@@ -1,0 +1,7 @@
+## Average execution time test of the code block
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tincidunt felis purus, a commodo sem auctor vitae. Curabitur facilisis erat ligula, eget vestibulum mauris cursus in. Integer luctus in lectus in condimentum. Donec tincidunt nec diam id consectetur. Quisque cursus convallis lacinia. Maecenas quis est sed leo rutrum lacinia fermentum vel enim. Morbi iaculis viverra viverra. Nullam auctor mollis justo vitae cursus. Mauris ac lorem et augue semper sollicitudin. Sed pellentesque, lectus ut pharetra finibus, tellus lorem volutpat ligula, vitae venenatis dolor nunc finibus felis. Integer hendrerit, eros ac eleifend accumsan, ante nibh cursus arcu, in sagittis sapien libero vel massa. Donec efficitur sagittis dolor, vel commodo metus aliquam sed. Aenean mollis leo ut sapien euismod, vel dignissim lectus varius. In hac habitasse platea dictumst.
+
+## Request latency performance test
+
+Maecenas dignissim magna turpis, quis semper velit iaculis a. Aenean efficitur velit leo, sit amet laoreet turpis fermentum vel. Nam at tellus nec arcu convallis cursus. Vestibulum est enim, finibus ut malesuada eget, vestibulum vitae enim. Aliquam erat volutpat. Sed nec enim quis mauris lobortis egestas. In hac habitasse platea dictumst. Ut congue lorem id odio cursus, vel gravida tortor fermentum. Mauris pulvinar quam vel lorem vestibulum, sed sollicitudin est vestibulum. Mauris libero mi, ultricies ut egestas ac, gravida in justo. Integer et tempus nunc, quis feugiat eros. In at mi et turpis tincidunt fringilla.
