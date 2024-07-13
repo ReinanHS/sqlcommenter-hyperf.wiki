@@ -2,10 +2,10 @@ To demonstrate the effectiveness of the Sqlcommenter Hyperf library, we will con
 
 - CPU always allocated
 - Minimum number of instances: 1
-- Maximum number of instances: 10
-- Memory per instance: 2GB
-- Number of vCPUs per instance: 2vCPU
-- Maximum concurrent requests per instance: 500
+- Maximum number of instances: 1
+- Memory per instance: 1GB
+- Number of vCPUs per instance: 1vCPU
+- Maximum concurrent requests per instance: 1000
 
 To create the Cloud Run, you can execute the command below:
 
