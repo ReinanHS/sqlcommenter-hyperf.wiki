@@ -171,7 +171,7 @@ After running the tests, we generated the following comparative graph:
 
 #### Analysis of results
 
-Analyzing the graph above, we can see that initially, the response times are very similar for both configurations. However, as CPU consumption increases and we approach the 2 vCPU limit, the disabled configuration (`False`) starts to perform slightly better.
+Analyzing the graph above, we can see that initially, the response times are very similar for both configurations. However, as CPU consumption increases and we approach the 1 vCPU limit, the disabled configuration (`False`) starts to perform slightly better.
 
 Examining the CPU utilization graphs, we observe that around 400 VUs, CPU usage was approximately 98% for both configurations. When the library is not intensely competing for CPU usage, it maintains very good performance, close to the disabled configuration. This suggests that under high-demand conditions, the disabled configuration can handle the load slightly better, resulting in a marginal increase in the number of requests served per second.
 
